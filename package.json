@@ -5,7 +5,7 @@
   "description": "Personal developer site static assets and lint configuration",
   "license": "MIT",
   "engines": {
-    "node": "^22.22.2 || >=24.15.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "lint": "npm run lint:html && npm run lint:css && npm run lint:sw",
